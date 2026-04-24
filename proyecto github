@@ -1,0 +1,22 @@
+codigo para transformar grados celsius 
+a Fahrenheit usando el lenguaje de
+programacion c++
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+int main()
+{//Declaracion de variable 
+float gf=0,gc=0;
+//solitamos captura
+cout<<"Grados celsius:";
+cin>>gc;
+cout<<"Grados fahrenheit:";
+cin>>gf;
+//Hacemos operacion 
+gf=gc+32;
+//Mostramos resultado
+cout<<"Los grados fahrenheit son:"<<gf;
+return 0;
+}
